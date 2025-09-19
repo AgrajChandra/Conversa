@@ -1,0 +1,228 @@
+.button1-fill{
+    font-family: "Figtree", sans-serif;
+    text-decoration:None;
+    font-size:13px;
+    font-weight:600;
+    border-radius:50px;
+    border:0px;
+    background:#a7adffd4;
+    border:0px solid #4b43c7;
+    padding:4px 10px;
+    color:#3748a5;
+    }
+.button1-fill:hover{
+      background-color: #5b5de9;
+      color:white;
+}
+.button1-fill:disabled{
+  background:#7279d7d4;
+  color:#3748a5;
+}
+.button2{
+  font-family: "Figtree", sans-serif;
+  text-decoration:None;
+  font-size:14px;
+  font-weight:600;
+  border-radius:50px;
+  border:1px solid rgb(89, 108, 142);
+  padding:4px 10px;
+  color:rgb(105, 126, 164);
+  background-color:rgb(243, 248, 255);
+  }
+.button2:hover{
+background-color:rgb(89, 108, 142);
+color:White;
+}
+.button2-fill{
+    font-family: "Figtree", sans-serif;
+    text-decoration:None;
+    font-size:14px;
+    font-weight:600;
+    border-radius:50px;
+    border:0px;
+    background:white;
+    padding:6px 10px;
+    color:black;
+    }
+.button2-fill:hover{
+      background-color: rgb(187, 200, 244);
+}
+
+.button3{
+  font-family: "Figtree", sans-serif;
+  text-decoration:None;
+  font-size:13px;
+  font-weight:600;
+  border-radius:50px;
+  border:1px solid rgb(9, 117, 241);
+  background:rgb(250, 252, 255);
+  padding:4px 10px;
+  color:rgb(9, 117, 241);
+  }
+.button3:hover{
+    background-color: rgb(9, 117, 241);
+    color:white;
+}
+
+.button3-fill-dark{
+    font-family: "Figtree", sans-serif;
+    text-decoration:None;
+    font-size:13px;
+    font-weight:600;
+    border-radius:50px;
+    border:0px;
+    background:#391db7;
+    padding:6px 10px;
+    color:white;
+    }
+.button3-fill-dark:hover{
+      background-color: #2a1199;
+      color:white;
+}
+.button3-fill-dark:disabled{
+  background:#4b31bd;
+  color:rgb(215, 215, 215);
+}
+
+.button4{
+    padding:0px 8px;
+    color:#201a6d;
+    border:0px;
+    background:transparent;
+  }
+  .button4:hover{
+    color:#645be9;
+  }
+
+  .button5-fill{
+    font-family: 'Roboto', sans-serif;
+    border-radius:100px;
+    color:rgb(213, 73, 73);
+    background:#fde4e4;
+    padding:6px 10px;
+    font-size:13px;
+    font-weight:600;
+    border:0px;
+  }
+
+  .button5-fill:hover{
+    color:white;
+    background:rgb(207, 0, 0);
+  }
+  
+  .button6{
+    font-family: 'Roboto', sans-serif;
+    border-radius:100px;
+    color:rgb(46, 255, 108);
+    border:1px solid rgb(87, 255, 137);
+    background:rgba(0, 130, 39, 0.2);
+    padding:5px 10px;
+    font-size:13px;
+    font-weight:500;
+  }
+
+  .button6:hover{
+    color:white;
+    background:rgb(0, 130, 39);
+  }
+
+  .agentButton{
+    font-family: "Figtree", sans-serif;
+    text-decoration:None;
+    font-size:12.5px;
+    font-weight:600;
+    border-radius:5px;
+    border:0px;
+    background:white;
+    padding:3px 8px;
+    color:rgb(35, 59, 112);
+    margin:3px;
+  }
+  .agentButton-active{
+    color:white;
+    background:#1c60ff;
+  }
+
+
+/* CONVERSA BUTTONS */
+  
+.greenbtn{
+  font-family: 'Roboto', sans-serif;
+  border-radius:100px;
+  color:rgb(6, 92, 32);
+  border:0px;
+  background:rgb(199, 230, 208);
+  padding:3px 10px;
+  font-size:13px;
+  font-weight:500;
+}
+
+.greenbtn:hover,.greenbtn-selected {
+  font-family: 'Roboto', sans-serif;
+  border-radius:100px;
+  border:0px;
+  padding:3px 10px;
+  font-size:13px;
+  font-weight:500;
+  color:white;
+  background:rgb(0, 130, 39);
+}
+
+.greenbtn:disabled{
+  color:rgb(92, 147, 108);
+  background:rgb(189, 217, 197);
+}
+
+.bluebtn{
+  font-family: 'Roboto', sans-serif;
+  border-radius:100px;
+  color:rgb(6, 33, 92);
+  border:0px;
+  background:rgb(215, 234, 255);
+  padding:3px 10px;
+  font-size:13px;
+  font-weight:500;
+}
+.bluebtn-outline{
+  font-family: 'Roboto', sans-serif;
+  border-radius:100px;
+  color:rgb(31, 83, 197);
+  border:0px;
+  background:transparent;
+  border:1px solid rgb(33, 81, 184);;
+  padding:3px 10px;
+  font-size:13px;
+  font-weight:500;
+}
+
+.bluebtn:hover , .bluebtn-outline:hover{
+  font-family: 'Roboto', sans-serif;
+  border-radius:100px;
+  border:0px;
+  padding:3px 10px;
+  font-size:13px;
+  font-weight:500;
+  color:white;
+  background:rgb(40, 85, 235);
+}
+
+.bluebtn:disabled, .bluebtn-outline:disabled{
+  color:rgb(31, 61, 127);
+  background:rgb(213, 230, 251);
+}
+
+.gradientbtn{
+  font-family: 'Roboto', sans-serif;
+  border-radius:100px;
+  color:white;
+  border:0px;
+  background: linear-gradient(to right ,#352fe8 20% , #5c36d0 40% );
+  padding:3px 10px;
+  font-size:12px;
+  font-weight:500;
+}
+
+.gradientbtn:hover {
+  color:white;
+  background: linear-gradient(to right ,#2722b4 10% , #44269e 50% )
+}

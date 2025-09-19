@@ -1,0 +1,168 @@
+.node-title {
+    font-weight: bold;
+    font-family: "Figtree", sans-serif;
+    font-size: 27px;
+    margin-bottom: 5px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    max-width: 300px;
+    font-weight:600;
+  }
+  
+  .node-content {
+    font-size:24px;
+    font-family: "Figtree", sans-serif;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    
+    max-width: 500px;
+  }
+  .node-content-nowrap {
+    font-size:24px;
+    font-family: "Figtree", sans-serif;
+    max-width: 500px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight:600;
+    background:linear-gradient(to right ,#82177d 20% , #3b0c74 60% );
+    -webkit-background-clip:text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+  }
+  
+  /* Specific node styles */
+  .pipeline-node {
+    min-width: 230px;
+    height: 260px;
+    background: rgb(206, 208, 248);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    transition: transform 0.3s ease;
+  }
+    /* Specific node styles */
+    .pipeline-node-outer {
+        width: 250px;
+        height: 280px;
+        background: rgb(98, 104, 223);
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 30px;
+        transition: transform 0.3s ease;
+      }
+
+  
+  .module-node {
+    padding: 20px;
+    border-radius: 20px;
+    width: 350px;
+    min-height: 80px;
+    background: rgb(245, 225, 255);
+    box-shadow: 0 4px 35px 5px rgba(128, 90, 209, 0.594);
+    border: 8px solid rgb(202, 137, 255);
+  }
+  
+  
+  .agent-node {
+    padding: 8px;
+    border-radius: 20px;
+    width: 500px;
+    min-height: 70px;
+    background: white;
+
+    border: 7px solid rgb(193, 202, 232);
+  }
+  
+
+  
+  /* Edge styles */
+  .react-flow__edge-path {
+    stroke-width:3;
+    stroke: #7789dd;
+  }
+  
+  .react-flow__edge.animated path {
+    stroke-dasharray: 5,5;
+  }
+  
+  .react-flow__controls {
+    bottom: 20px;
+    right: 20px;
+  }
+  
+  .react-flow__attribution {
+    display: none;
+  }
+
+
+/* TREE NODES */
+
+
+
+
+.tree-node .bi {
+  color: rgb(0, 0, 0);
+  font-size:13px;
+}
+
+.tree-node:hover {
+  background-color: rgba(194, 213, 255, 0.212);
+  border-radius:10px;
+}
+
+.tree-node-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a222d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 250px;
+  font-family: "Figtree", sans-serif;
+}
+
+.section-tree-node{
+  font-size: 13px;
+  color: #432712;
+  font-family: "Figtree", sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+.agent-tree-node {
+  font-size: 12px;
+  font-family: "Figtree", sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+  background: #4a63f4;
+  border-radius:50px;
+  padding:1px 10px;
+  font-family: "Figtree", sans-serif;
+  display:inline-block;
+  color:rgb(255, 255, 255);
+  font-weight:500;
+  margin:3px;
+}
+
+.status-badge {
+  font-size: 10.5px;
+  padding: 2px 8px;
+  font-family: "Figtree", sans-serif;
+  border-radius: 12px;
+  font-weight:600;
+  background: rgb(255, 255, 255);
+  color: #0044ff;
+  margin-left: 8px;
+}

@@ -1,0 +1,22 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: #f1f3f7;
+}
+
+.main-content {
+  display: flex;
+  flex-grow: 1;
+  background-color: #f3f5fa;
+  margin-left: 280px; /* Account for sidebar width */
+}
+
+.chat-area {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #edf1f6;
+  /* This ensures the chat window grows and the input stays at the bottom */
+}

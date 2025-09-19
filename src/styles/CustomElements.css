@@ -1,0 +1,251 @@
+/*FILE SELECTION CSS */
+.choose-files {
+    background-color: #826fff;
+    color: rgb(255, 255, 255);
+    border-radius: 100px;
+    width: 100%;
+    padding: 6px;
+    border: 0px;
+    cursor: pointer;
+    font-size:13px;
+  }
+  
+  
+  .choose-files::file-selector-button {
+    background-color: #2e316b;
+    color: rgb(195, 200, 243);
+    padding: 4px 16px;
+    border: none;
+    border-radius: 100px;
+    margin: 1px;
+    margin-right:16px;
+    cursor: pointer;
+  }
+  
+
+/* Custom scrollbar styles */
+.sidebar::-webkit-scrollbar,
+.sidebar-inner::-webkit-scrollbar,
+.sidebar-inner4::-webkit-scrollbar,
+.dashboard-table-card::-webkit-scrollbar{
+   width: 6px;
+  }
+
+.sidebar::-webkit-scrollbar-track,
+.sidebar-inner::-webkit-scrollbar-track,
+.sidebar-inner4::-webkit-scrollbar-track,
+.dashboard-table-card::-webkit-scrollbar-track {
+   background: #f1f1f1;
+ }
+
+.sidebar::-webkit-scrollbar-thumb,
+.sidebar-inner::-webkit-scrollbar-thumb ,
+.sidebar-inner4::-webkit-scrollbar-thumb ,
+.dashboard-table-card::-webkit-scrollbar-thumb{
+  background: #b8bfc7;
+  border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover,
+.sidebar-inner::-webkit-scrollbar-thumb:hover ,
+.sidebar-inner4::-webkit-scrollbar-thumb:hover ,
+.dashboard-table-card::-webkit-scrollbar-thumb:hover{
+   background: #9ea4ab;
+}
+
+
+
+/*TABLE */
+.bind-text{
+  overflow: hidden;           /* Hide any overflow content */
+  white-space: nowrap;        /* Prevent text from wrapping to the next line */
+  width:20vh;
+  display:inline-block;
+  text-overflow: ellipsis;
+ height:61px;
+  
+}
+
+ .table-container{
+  background:#32378e;
+  border-radius:10px;
+  padding: 10px;
+  margin-bottom:10px;
+ }
+
+ .borderless td, .borderless th {
+  border: none;
+  background:transparent;
+}
+
+.table-status-bg{
+  background:rgba(12, 10, 12, 0.274);
+}
+
+.status{
+  padding:7px 15px;
+  border-radius:100px;
+  margin:10px;
+  width:100%;
+}
+.bg-secondary-custom{
+  background:rgb(153, 172, 255);
+}
+
+.bg-custom-light-blue{
+  background:rgb(132, 185, 255);
+}
+
+
+/*INPUT*/
+.customInput1{
+  font-family: "Figtree", sans-serif;
+  font-size:14px;
+  font-weight:500;
+  padding:8px 5px 8px 35px;
+  background:white;
+  border:1px solid #ffffff;
+ 
+
+}
+.customInput2{
+  font-family: "Figtree", sans-serif;
+  font-size:13px;
+  font-weight:500;
+  background:#e5e7ff7e;
+  border:1px solid #7c81d7;
+  color:black;
+
+}
+.customDropdown{
+  background:white;
+  display: inline-block; 
+  border:1px solid rgb(209, 211, 223);
+  padding:7px 10px;
+  border-radius:30px;
+  font-family: "Figtree", sans-serif;
+  font-size:14px;
+  font-weight:500;
+}
+.formlabel{
+  font-family: "Figtree", sans-serif;
+  font-size:14px;
+  font-weight:500;
+  margin-bottom:5px;
+  color:black;
+}
+
+.searchinput2{
+  font-family: 'Roboto', sans-serif;
+  border-radius:5px;
+  background:rgb(238, 239, 255);
+  color:black;
+  font-size:14px;
+  padding:5px 30px 5px 12px;
+  border:1px solid #a1a5e6;
+  width:100%;
+  margin:0px;
+}
+
+/*MOVING GRADIENT DIV */
+.gradient-container {
+  position: relative;
+  width: 100%;
+  height: 20vh;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top:-4%;
+}
+
+.content-area {
+  width: 60%;
+  height: 40%;
+  position: relative;
+  overflow: visible;
+  background: #fff;
+}
+
+/* Blur spots disabled — keeping icon area clean */
+.blur-spot { display:none; }
+
+.spot1 {}
+
+.spot2 {}
+
+.spot3 {}
+
+.spot4 {}
+
+@keyframes move {
+  0%, 100% {
+      transform: translate(0, 0) scale(1.5);
+  }
+  20% {
+      transform: translate(50px, 40px) scale(1.2);
+  }
+  40% {
+      transform: translate(-30px, 60px) scale(1.3);
+  }
+  60% {
+      transform: translate(-50px, -40px) scale(1.1);
+  }
+  80% {
+      transform: translate(40px, -50px) scale(1.4);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+      transform: translateY(0px);
+  }
+  50% {
+      transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+      transform: scale(1);
+      opacity: 1;
+  }
+  50% {
+      transform: scale(1.05);
+      opacity: 0.8;
+  }
+}
+
+@keyframes slideIn {
+  0% {
+      transform: translateX(-100%);
+      opacity: 0;
+  }
+  100% {
+      transform: translateX(0);
+      opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+      transform: translateY(30px);
+      opacity: 0;
+  }
+  100% {
+      transform: translateY(0);
+      opacity: 1;
+  }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+      transform: translateY(0);
+  }
+  40% {
+      transform: translateY(-10px);
+  }
+  60% {
+      transform: translateY(-5px);
+  }
+}
